@@ -1,0 +1,79 @@
+Role overview:
+
+We’re hiring hands-on Cloud Operations Engineers for our 24/7, work-from-office Operations Centre to support both infrastructure and application layers.
+
+You will monitor and operate production systems, own incident triage and recovery, and collaborate with Product and Engineering teams to maintain service health and stability.
+
+The role requires strong infrastructure management skills and the ability to perform application-level checks and troubleshooting across a diverse technology stack.
+
+
+
+
+
+
+
+
+*from job description*
+
+AWS services: CloudFront, EC2, ECS, RDS Aurora, Elasticache, and CloudWatch
+
+Redis, PostgreSQL, and Apache Solr for data caching, storage, and search indexing
+
+Docker, Terraform, Git and GitHub
+
+Knowledge of Ruby on Rails would be a bonus
+
+Strong Linux administration skills including user management, file systems, certificates, and cron jobs
+
+Familiarity with application-level troubleshooting (REST APIs, background jobs, logs, etc.)
+
+Exposure to monitoring and observability tools (AppSignal, Datadog, CloudWatch, New Relic)
+
+Good scripting ability in Bash or Python for automation and operational tasks
+
+Experience in incident management within 24/7 operational environments
+
+
+
+
+
+
+
+from profile Srikanth:
+
+AWS, Terraform, Docker, Ansible, GitHub, vpc, lambda, ECS, GitLab, saas,paas,iaas
+Azure functions, Azure Devops Services, azure cosmodb, Azure Key vault
+
+
+
+
+Thursday:
+
+Terraform, ansible, Linux, Docker, Jenkins and Kubernetes
+
+
+Saturday:
+aws services, python, Monitoring tools
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

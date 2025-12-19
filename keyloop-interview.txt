@@ -1,0 +1,103 @@
+Questions are in descriptions
+
+anisble:
+
+https://www.youtube.com/watch?v=j5PgN0J3d7M
+
+https://www.youtube.com/watch?v=Aj4PjM6cj0I -- DGR upload
+
+https://www.youtube.com/watch?v=Jq-FUEXfWuw --error questions
+
+https://www.youtube.com/watch?v=1EMOMGmT9uY -- scenario based
+
+https://www.youtube.com/watch?v=XWNEEAu3fV0 -- integration with Jenkins
+
+how to install ansible and how to intergarate with Jenkins and other tools aswell and what is the template
+
+***********************************************************************************************************
+
+Terraform:
+
+https://www.youtube.com/watch?v=8oNbpS2gcx4 ---questions
+
+https://www.youtube.com/watch?v=3Ex-HtbgvyE
+
+https://www.youtube.com/watch?v=boPftMLsMzQ
+
+https://www.youtube.com/watch?v=AZlE5R0Er_k -- scenario
+
+https://www.youtube.com/watch?v=fYjieVmUsrA --some advanced
+
+************************************************************************************************************
+
+Linux:
+
+https://www.youtube.com/watch?v=MxfLlmSofNc
+
+https://www.youtube.com/watch?v=TuKtmk3qBXk
+
+https://www.youtube.com/watch?v=6ZSyYCPofrE
+
+https://www.youtube.com/watch?v=NeLTNCOV-ic&t=64s
+
+https://www.youtube.com/watch?v=W0TdmqAyJOc
+
+***********************************************************************************************************
+
+Docker:
+
+https://www.youtube.com/watch?v=HHcgzhfuaWc ---- questions pdf downloaded
+
+https://www.youtube.com/watch?v=I6ZBUEc4LrU --abhishek
+
+https://www.youtube.com/watch?v=gWHuC1vsUeI --questions in description
+
+
+https://www.youtube.com/watch?v=yB6Gg_T8vB0
+
+https://www.youtube.com/watch?v=D72sqdJ5tSU
+
+https://www.youtube.com/watch?v=WPmrgjxLrN0
+https://www.youtube.com/watch?v=nH5wrKsznjg --- docker errors
+
+*************************************************************************************************************
+
+git:
+
+https://www.youtube.com/watch?v=w7ipx74g0kU
+
+https://www.youtube.com/watch?v=bavtDEDGWCs
+
+******************************************************************************************************
+
+
+AWS services: CloudFront, EC2, ECS, RDS Aurora, Elasticache, and CloudWatch
+
+Redis, PostgreSQL, and Apache Solr for data caching, storage, and search indexing
+
+vpc, lambda, ECS, GitLab, saas,paas,iaas
+
+
+**********************************************************************************************
+
+Jenkins:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
